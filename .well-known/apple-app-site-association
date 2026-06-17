@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H5QYMJJ8YL.com.kylewilliams53.tether"],
+        "components": [
+          {
+            "/": "/invite/*",
+            "comment": "Handles invite deep links"
+          }
+        ]
+      }
+    ]
+  }
+}
